@@ -1,0 +1,326 @@
+/* ============================================
+   CineBlog — CSS custom
+   Grid e Modal forniti da Bootstrap,
+   tutto il resto è stilizzato a mano.
+   ============================================ */
+
+:root {
+    --nero: #14110f;
+    --oro: #e0b04c;
+    --grigio: #f4f4f4;
+    --testo: #2b2b2b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--testo);
+    line-height: 1.6;
+}
+
+/* ============ NAVBAR FISSA ============ */
+.navbar-fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--nero);
+    z-index: 1000;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    color: var(--oro);
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar-menu {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+}
+
+.navbar-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.25s;
+}
+
+.navbar-menu a:hover {
+    color: var(--oro);
+}
+
+/* ============ HERO SECTION ============ */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(20, 17, 15, 0.65);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 4.5rem;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: var(--oro);
+    color: var(--nero);
+    padding: 14px 38px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: transform 0.2s, background-color 0.25s;
+}
+
+.hero-btn:hover {
+    background-color: #fff;
+    transform: translateY(-3px);
+}
+
+/* ============ TITOLI SEZIONI ============ */
+.section-title {
+    text-align: center;
+    font-size: 2.4rem;
+    color: var(--nero);
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 45px;
+}
+
+/* ============ SEZIONE FILM ============ */
+.film-section {
+    padding: 90px 0;
+    background-color: var(--grigio);
+}
+
+.film-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    height: 100%;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.film-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.film-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.film-body {
+    padding: 22px;
+}
+
+.film-genre {
+    display: inline-block;
+    background-color: var(--oro);
+    color: var(--nero);
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.film-body h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: var(--nero);
+}
+
+.film-body p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* ============ FORM LAVORA CON NOI ============ */
+.work-section {
+    padding: 90px 0;
+    background-color: #fff;
+}
+
+.work-form {
+    background-color: var(--grigio);
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--nero);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.25s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--oro);
+}
+
+.submit-btn {
+    background-color: var(--nero);
+    color: var(--oro);
+    border: none;
+    padding: 13px 34px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.25s, color 0.25s;
+}
+
+.submit-btn:hover {
+    background-color: var(--oro);
+    color: var(--nero);
+}
+
+/* ============ FOOTER ============ */
+.footer {
+    background-color: var(--nero);
+    color: #ccc;
+    padding: 55px 0 25px;
+}
+
+.footer h4 {
+    color: var(--oro);
+    margin-bottom: 15px;
+}
+
+.footer p {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.footer-social {
+    display: flex;
+    gap: 18px;
+    margin-top: 5px;
+}
+
+.footer-social a {
+    color: #ccc;
+    font-size: 1.6rem;
+    transition: color 0.25s, transform 0.2s;
+}
+
+.footer-social a:hover {
+    color: var(--oro);
+    transform: translateY(-3px);
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* ============ RESPONSIVE — MEDIA QUERIES ============ */
+
+/* Tablet e sotto: navbar più compatta */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .navbar-menu {
+        gap: 15px;
+        font-size: 0.9rem;
+    }
+
+    .footer .col-12 {
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+}
+
+/* Smartphone: nasconde il menu, lascia solo il brand */
+@media (max-width: 576px) {
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .navbar-menu {
+        display: none;
+    }
+
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+
+    .work-form {
+        padding: 25px;
+    }
+}
